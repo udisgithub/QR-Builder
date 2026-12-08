@@ -34,7 +34,29 @@ cd qr-builder
 python3 -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+```
+
+## Running
+
+Once installed, start the app from the project folder (macOS/Linux):
+
+```bash
+./run.sh
+```
+
+- There is no need to activate the virtual environment; the script uses `.venv` directly.
+- The `./` is required, because the shell doesn't look for commands in the current folder.
+- From any other folder, use the full path, in quotes if it contains spaces:
+  ```bash
+  "/path/to/QR builder/run.sh"
+  ```
+
+On Windows, or to run it manually:
+
+```bash
+source .venv/bin/activate      # Windows: .venv\Scripts\activate
 python main.py
+deactivate                     # leave the virtual environment when done
 ```
 
 ## Dependencies
